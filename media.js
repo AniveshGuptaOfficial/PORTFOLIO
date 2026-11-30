@@ -42,7 +42,7 @@ window.MEDIA_IDS = {
   "Strategic supply chain network optimization using Quantum Algorithm.pdf": "1GEW4VocBOE6owK2jh7boq4LJawOQ1dGi",
   "Bank Branch Networking.pdf": "1fyeSEcQy3OjGIDzglwJ_zcO0OBN2lZJd",
   "The Impact of Operating System Choices on DevOps Practices.pdf": "1qyvGKk0ZOPm5vEsByR3fJ7NNlQskwIXa",
-  "Vaidyum.pdf": "1lahCpgp6OlK0Ycz7B9zDjTi-WjUlLE_u",
+  "Vaidyum.pdf": "1R0Qw0kSX5dEUzZ4Om8uMV5wB6aL-wcmo",
 
   // ── Resume ──
   "Resume.pdf": "1YbxBUX2UzFKRu5FIz9KnamZOyC5S7IAo",
